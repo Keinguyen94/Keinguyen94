@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="nice.gif" width="400" alt="Never Give Up">
+  <img src="nice.gif" width="100%" alt="Never Give Up">
 </p>
